@@ -391,23 +391,23 @@ class _MyOrderState extends State<MyOrder> {
                     Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
                   },
                 ),
-                ListTile(
-                  leading: Icon(Icons.shopping_bag, color: primaryColor),
-                  title: Text('পণ্য'),
-                  onTap: () {
-                    Navigator.pop(context);
-                    Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
-                  },
-                ),
-                ListTile(
-                  leading: Icon(Icons.receipt, color: primaryColor),
-                  title: Text('অর্ডার'),
-                  onTap: () {
-                    Navigator.pop(context);
-                    // Already on Order page, just close drawer
-                    Navigator.pop(context);
-                  },
-                ),
+                // ListTile(
+                //   leading: Icon(Icons.shopping_bag, color: primaryColor),
+                //   title: Text('পণ্য'),
+                //   onTap: () {
+                //     Navigator.pop(context);
+                //     Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
+                //   },
+                // ),
+                // ListTile(
+                //   leading: Icon(Icons.receipt, color: primaryColor),
+                //   title: Text('অর্ডার'),
+                //   onTap: () {
+                //     Navigator.pop(context);
+                //     // Already on Order page, just close drawer
+                //     Navigator.pop(context);
+                //   },
+                // ),
                 ListTile(
                   leading: Icon(Icons.gavel, color: primaryColor),
                   title: Text('নিলাম'),

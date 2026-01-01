@@ -26,13 +26,9 @@ class PersistentBottomNavBar extends StatelessWidget {
           break;
         case 1:
           Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
-          // Navigate to orders
-          break;
-        case 2:
-          Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
           // Navigate to auctions
           break;
-        case 3:
+        case 2:
           Get.offAllNamed(AppRoutes.BOTTOMNAVBAR);
           // Navigate to bids
           break;
@@ -75,19 +71,10 @@ class PersistentBottomNavBar extends StatelessWidget {
             ),
             BottomNavigationBarItem(
               icon: Image.asset(
-                "assets/navbarordericon.png",
-                height: 25,
-                color:
-                    currentIndex == 1 ? navbarSelectColor : navbarUnSelectColor,
-              ),
-              label: "অর্ডার সমূহ",
-            ),
-            BottomNavigationBarItem(
-              icon: Image.asset(
                 "assets/navbarbidicon.png",
                 height: 25,
                 color:
-                    currentIndex == 2 ? navbarSelectColor : navbarUnSelectColor,
+                    currentIndex == 1 ? navbarSelectColor : navbarUnSelectColor,
               ),
               label: "আমার নিলাম",
             ),
@@ -96,7 +83,7 @@ class PersistentBottomNavBar extends StatelessWidget {
                 "assets/navbarmybidicon.png",
                 height: 25,
                 color:
-                    currentIndex == 3 ? navbarSelectColor : navbarUnSelectColor,
+                    currentIndex == 2 ? navbarSelectColor : navbarUnSelectColor,
               ),
               label: "আমার বিডসমুহ",
             ),

@@ -26,13 +26,9 @@ class _BottomNavbarState extends State<BottomNavbar> {
     switch (currentIndex) {
       case 0:
         return _buildAppBar('হোম', showDrawer: true);
-      // case 1:
-      //   return _buildAppBar('সব পণ্য', showDrawer: true);
-      case 2:
-        return _buildAppBar('অর্ডার সমূহ', showDrawer: true);
-      case 3:
+      case 1:
         return _buildAppBar('আমার নিলাম', showDrawer: true);
-      case 4:
+      case 2:
         return _buildAppBar('আমার বিডসমুহ', showDrawer: true);
       default:
         return _buildAppBar('হোম');
@@ -169,11 +165,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: _getCurrentAppBar(),
-      drawer: currentIndex == 0 ||
-              // currentIndex == 1 ||
-              currentIndex == 2 ||
-              currentIndex == 3 ||
-              currentIndex == 4
+      drawer: currentIndex == 0 || currentIndex == 1 || currentIndex == 2
           ? Drawer(
               child: Container(
                 color: backgroundColor,
@@ -239,29 +231,12 @@ class _BottomNavbarState extends State<BottomNavbar> {
                             setState(() => currentIndex = 0);
                           },
                         ),
-                        // ListTile(
-                        //   leading:
-                        //       Icon(Icons.shopping_bag, color: primaryColor),
-                        //   title: Text('পণ্য'),
-                        //   onTap: () {
-                        //     Navigator.pop(context);
-                        //     setState(() => currentIndex = 1);
-                        //   },
-                        // ),
-                        ListTile(
-                          leading: Icon(Icons.receipt, color: primaryColor),
-                          title: Text('অর্ডার'),
-                          onTap: () {
-                            Navigator.pop(context);
-                            setState(() => currentIndex = 2);
-                          },
-                        ),
                         ListTile(
                           leading: Icon(Icons.gavel, color: primaryColor),
                           title: Text('নিলাম'),
                           onTap: () {
                             Navigator.pop(context);
-                            setState(() => currentIndex = 3);
+                            setState(() => currentIndex = 1);
                           },
                         ),
                         ListTile(
@@ -269,7 +244,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
                           title: Text('বিড'),
                           onTap: () {
                             Navigator.pop(context);
-                            setState(() => currentIndex = 4);
+                            setState(() => currentIndex = 2);
                           },
                         ),
                         Divider(),
@@ -292,8 +267,6 @@ class _BottomNavbarState extends State<BottomNavbar> {
         index: currentIndex,
         children: [
           _NoAppBarWrapper(child: HomeScreen()),
-          // DirectProductPurchaseScreen(),
-          _NoAppBarWrapper(child: MyOrder()),
           _NoAppBarWrapper(child: MyAuction()),
           _NoAppBarWrapper(child: MyBid()),
         ],
@@ -319,30 +292,12 @@ class _BottomNavbarState extends State<BottomNavbar> {
             ),
             label: "হোম",
           ),
-          // BottomNavigationBarItem(
-          //   icon: Icon(
-          //     Icons.shopping_bag,
-          //     size: Responsive.mediumIconSize,
-          //     color:
-          //         currentIndex == 1 ? navbarSelectColor : navbarUnSelectColor,
-          //   ),
-          //   label: "পণ্য",
-          // ),
-          BottomNavigationBarItem(
-            icon: Image.asset(
-              "assets/navbarordericon.png",
-              height: Responsive.mediumIconSize,
-              color:
-                  currentIndex == 2 ? navbarSelectColor : navbarUnSelectColor,
-            ),
-            label: "অর্ডার",
-          ),
           BottomNavigationBarItem(
             icon: Image.asset(
               "assets/navbarbidicon.png",
               height: Responsive.mediumIconSize,
               color:
-                  currentIndex == 3 ? navbarSelectColor : navbarUnSelectColor,
+                  currentIndex == 1 ? navbarSelectColor : navbarUnSelectColor,
             ),
             label: "নিলাম",
           ),
@@ -351,7 +306,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
               "assets/navbarmybidicon.png",
               height: Responsive.mediumIconSize,
               color:
-                  currentIndex == 4 ? navbarSelectColor : navbarUnSelectColor,
+                  currentIndex == 2 ? navbarSelectColor : navbarUnSelectColor,
             ),
             label: "বিড",
           ),
