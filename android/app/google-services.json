@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694685759295",
+    "project_id": "krishian-cd9a6",
+    "storage_bucket": "krishian-cd9a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694685759295:android:f4b78e426c0944d683058a",
+        "android_client_info": {
+          "package_name": "com.krishian.arot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfhjdgLFKUB_Q_kIxOEYW1_xsTPlI0-dk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
